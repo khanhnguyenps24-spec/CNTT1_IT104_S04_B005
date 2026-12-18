@@ -19,4 +19,4 @@ Ghi điều bạn đọc được trên máy của mình, không chép từ tài
 | Ngăn Accessibility: tên của ô mật khẩu | <label for="mat-khau">Mật khẩu</label> liên kết với ô có id="mat-khau". |
 | Chế độ thiết bị 390 px và bề rộng 1280 px: có phải cuộn ngang không | không |
 
-Một điều tôi phải sửa sau khi kiểm (nếu có): ...
+Một điều tôi phải sửa sau khi kiểm (nếu có): không có
